@@ -5,7 +5,7 @@ const Headers = () => {
   return (
     <header>
         <div className="container">
-            <div classname="grid navbar-grid">
+            <div className="grid navbar-grid">
               <div className="Logo">
                 <NavLink to="/">
                 <h1>WorldAtlas</h1>
