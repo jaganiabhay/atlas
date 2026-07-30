@@ -1,7 +1,6 @@
 import React from 'react'
-import HeroSection from '../assets/components/Layout/UI/heroSection'
-import About from './About'
-
+import  About  from "./About";
+import  HeroSection  from '../components/UI/HeroSection';
 const Home = () => {
   return (
     <>

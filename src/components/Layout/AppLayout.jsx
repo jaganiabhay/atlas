@@ -1,6 +1,6 @@
 import React from 'react'
-import Headers from './ui/Headers'
-import Footers from './ui/Footers'
+import  Headers  from "../UI/Headers";
+import  Footers  from "../UI/Footer";
 import { Outlet } from 'react-router-dom'
 
 const AppLayout = () => {
